@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "owner": "puebloaguilar",
-  "updatedAt": "2026-11-03T12:00:17.507Z",
+  "updatedAt": "2026-11-10T12:00:13.811Z",
   "all": {
     "startDate": "2026-03-08",
-    "endDate": "2026-11-03",
-    "inputTokens": 1170587574,
-    "outputTokens": 221849203,
+    "endDate": "2026-11-10",
+    "inputTokens": 1213556009,
+    "outputTokens": 232371661,
     "cacheCreationTokens": 131888749,
-    "cacheReadTokens": 60696414568,
-    "totalTokens": 62220740094,
-    "activeDays": 97,
-    "messages": 439598,
-    "sessions": 5282,
-    "toolCalls": 380720
+    "cacheReadTokens": 63139243752,
+    "totalTokens": 64717060171,
+    "activeDays": 105,
+    "messages": 451830,
+    "sessions": 5331,
+    "toolCalls": 390571
   },
   "week": {
-    "startDate": "2026-10-28",
-    "endDate": "2026-11-03",
-    "inputTokens": 136823712,
-    "outputTokens": 32107951,
+    "startDate": "2026-11-04",
+    "endDate": "2026-11-10",
+    "inputTokens": 33176795,
+    "outputTokens": 8020190,
     "cacheCreationTokens": 0,
-    "cacheReadTokens": 11614565248,
-    "totalTokens": 11783496911,
-    "activeDays": 6,
-    "messages": 54170,
-    "sessions": 119,
-    "toolCalls": 46371
+    "cacheReadTokens": 1964536320,
+    "totalTokens": 2005733305,
+    "activeDays": 7,
+    "messages": 9253,
+    "sessions": 32,
+    "toolCalls": 7423
   }
 }

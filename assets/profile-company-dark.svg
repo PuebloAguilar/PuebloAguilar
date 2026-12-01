@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" width="1050" height="64" viewBox="0 574 1050 64" role="img" aria-labelledby="title description">
 <title id="title">SOCEO.AI</title>
-<desc id="description">ASCII rendering of the SOCEO symbol for Pueblo Aguilar, Founder and CMO. Lifetime AI usage: 64717060171 tokens, 451830 messages, 5331 sessions. Collected 10 Nov 2026 09:00 BRT.</desc>
+<desc id="description">ASCII rendering of the SOCEO symbol for Pueblo Aguilar, Founder and CMO. Lifetime AI usage: 89895879467 tokens, 577116 messages, 6252 sessions. Collected 01 Dec 2026 09:00 BRT.</desc>
 <rect width="1050" height="638" rx="15" fill="#161b22"/>
 <rect width="448" height="638" fill="#000000"/>
 <g font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-weight="600" font-size="18.5" xml:space="preserve">
@@ -17,16 +17,16 @@
 <text x="474" y="220"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Instagram</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> .................... </tspan><tspan fill="#a5d6ff">@puebloaguilar</tspan></text>
 <text x="474" y="246"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">LinkedIn</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ........................ </tspan><tspan fill="#a5d6ff">/in/opueblo</tspan></text>
 <text x="474" y="298" fill="#c9d1d9" font-size="18.5">- AI Usage ──────────────────────────────────────</text>
-<text x="474" y="324"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Tokens.All</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ........................... </tspan><tspan fill="#a5d6ff">64.72B</tspan></text>
-<text x="474" y="350"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Input</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ............. </tspan><tspan fill="#a5d6ff">1.21B  |  Output: 232.37M</tspan></text>
-<text x="474" y="376"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Cache.Read</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ........................... </tspan><tspan fill="#a5d6ff">63.14B</tspan></text>
-<text x="474" y="402"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Cache.Write</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ......................... </tspan><tspan fill="#a5d6ff">131.89M</tspan></text>
-<text x="474" y="428"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Sessions</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ...... </tspan><tspan fill="#a5d6ff">5,331  |  Tool calls: 390,571</tspan></text>
-<text x="474" y="454"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Messages</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ....... </tspan><tspan fill="#a5d6ff">451,830  |  Active days: 105</tspan></text>
-<text x="474" y="480"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Tokens/Day</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> .. </tspan><tspan fill="#a5d6ff">616.35M  |  Messages/Day: 4,303</tspan></text>
-<text x="474" y="506"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Tokens.7d</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ...... </tspan><tspan fill="#a5d6ff">2.01B  |  Messages.7d: 9,253</tspan></text>
-<text x="474" y="532"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Sessions.7d</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> .......... </tspan><tspan fill="#a5d6ff">32  |  Tools.7d: 7,423</tspan></text>
-<text x="474" y="558"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Tokens/Session</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ....................... </tspan><tspan fill="#a5d6ff">12.14M</tspan></text>
-<text x="474" y="610"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Collected</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ............. </tspan><tspan fill="#a5d6ff">10 Nov 2026 09:00 BRT</tspan></text>
+<text x="474" y="324"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Tokens.All</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ........................... </tspan><tspan fill="#a5d6ff">89.90B</tspan></text>
+<text x="474" y="350"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Input</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ............. </tspan><tspan fill="#a5d6ff">1.51B  |  Output: 316.24M</tspan></text>
+<text x="474" y="376"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Cache.Read</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ........................... </tspan><tspan fill="#a5d6ff">87.85B</tspan></text>
+<text x="474" y="402"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Cache.Write</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ......................... </tspan><tspan fill="#a5d6ff">221.08M</tspan></text>
+<text x="474" y="428"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Sessions</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ...... </tspan><tspan fill="#a5d6ff">6,252  |  Tool calls: 502,064</tspan></text>
+<text x="474" y="454"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Messages</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ....... </tspan><tspan fill="#a5d6ff">577,116  |  Active days: 123</tspan></text>
+<text x="474" y="480"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Tokens/Day</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> .. </tspan><tspan fill="#a5d6ff">730.86M  |  Messages/Day: 4,692</tspan></text>
+<text x="474" y="506"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Tokens.7d</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ..... </tspan><tspan fill="#a5d6ff">4.97B  |  Messages.7d: 21,304</tspan></text>
+<text x="474" y="532"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Sessions.7d</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ........ </tspan><tspan fill="#a5d6ff">199  |  Tools.7d: 19,638</tspan></text>
+<text x="474" y="558"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Tokens/Session</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ....................... </tspan><tspan fill="#a5d6ff">14.38M</tspan></text>
+<text x="474" y="610"><tspan fill="#758396">. </tspan><tspan fill="#9c6bff">Collected</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#758396"> ............. </tspan><tspan fill="#a5d6ff">01 Dec 2026 09:00 BRT</tspan></text>
 </g>
 </svg>
